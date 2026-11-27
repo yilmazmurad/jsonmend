@@ -1,0 +1,41 @@
+{
+    "name": "yilmazmurad/jsonmend",
+    "description": "Zero-dependency RFC 6901 JSON Pointer, RFC 6902 JSON Patch (atomic apply + diff) and RFC 7396 JSON Merge Patch for PHP 8.3+",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["json", "json-patch", "json-pointer", "merge-patch", "rfc6902", "rfc6901", "rfc7396", "diff"],
+    "homepage": "https://github.com/yilmazmurad/jsonmend",
+    "authors": [
+        {
+            "name": "Murat Yılmaz",
+            "homepage": "https://github.com/yilmazmurad"
+        }
+    ],
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Yilmazmurad\\JsonMend\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Yilmazmurad\\JsonMend\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "check": ["@test", "@analyse"]
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
